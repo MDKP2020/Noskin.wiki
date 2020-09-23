@@ -9,4 +9,10 @@
 5. Нажать ok
 
 # Подключение к БД
+Открыть вкладку Database -> Data Source -> PostgreSQL
 ![](https://i.ibb.co/s90s70d/image.png)
+1. Установить драйвер для работы с PostgreSQL, если он не установлен
+2. В поле `Host` ввести `test1.seschool.ru`
+3. В поле `user` ввести `noskin`
+4. В Поле `password` ввести пароль
+5. Нажать `ok`
