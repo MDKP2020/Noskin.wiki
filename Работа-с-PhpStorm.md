@@ -9,4 +9,4 @@
 5. Нажать ok
 
 # Подключение к БД
-![](https://ibb.co/DfxwdxH)
+![](https://i.ibb.co/s90s70d/image.png)
